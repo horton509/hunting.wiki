@@ -24,7 +24,7 @@ To string a bow, you have to make sure that the string is taut, it mustn’t be 
 
 ![](https://www.hunter-ed.com/images/drawings/bow_hunter_stringing_bow.jpg)
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ta-PW-Fq12U" frameborder="0" allowfullscreen></iframe>
+https://www.youtube.com/watch?v=ta-PW-Fq12U
 
 # 6.	Tiller the bow
 This step gets frequently forgotten, but it would be a good tip to do this step, especially you are serious about having a useful bow. The purpose of tillering is to check if the bow you have created passes all sorts of tests, and fits to your requirements. You can check for cracks with this method, and other imperfections that you may want to revise on. 
@@ -47,4 +47,4 @@ This may be done with sharpening the other edge of the arrow that you are almost
 
 And so now, with just following these steps, you are now ready to be a bowman! Enjoy your new tool, and if this is the first time for you to take up hunting, remember, it may take some time to of getting used to, before you can perfect your game. 
 
-https://www.youtube.com/embed/FwU2-SUTVsc
+https://www.youtube.com/watch?v=FwU2-SUTVsc
