@@ -24,6 +24,7 @@ To string a bow, you have to make sure that the string is taut, it mustn’t be 
 
 ![](https://www.hunter-ed.com/images/drawings/bow_hunter_stringing_bow.jpg)
 
+https://hunthacks.com/best-compound-bow/
 https://www.youtube.com/watch?v=ta-PW-Fq12U
 
 # 6.	Tiller the bow
